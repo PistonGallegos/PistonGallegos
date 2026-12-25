@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm PistonGallegos ✨
 
-<!--
-**PistonGallegos/PistonGallegos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Exploring AI/ML
 
-Here are some ideas to get you started:
+I'm a cloud engineer. I break things, then fix them. Writing from Lausanne, Switzerland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Learning Spanish
+
+## Toolbox
+
+- Elixir, C & Linux, SQL, TypeScript & React, Python, Go & Docker, Swift
+
+## A few things about me
+
+- 📍 Based in Lausanne, Switzerland
+- 🌱 Learning Lithuanian and Polish
+- 🗣️ Speaks Estonian
+
+_Thanks for reading — feel free to look around._
